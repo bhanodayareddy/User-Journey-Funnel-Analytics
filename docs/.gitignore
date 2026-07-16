@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual Environment
+venv/
+.env
+
+# VS Code
+.vscode/
+
+# Power BI temporary files
+*.tmp
+*.bak
+
+# OS Files
+.DS_Store
+Thumbs.db

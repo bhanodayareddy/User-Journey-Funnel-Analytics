@@ -1,0 +1,1001 @@
+product_id,product_name,category,price
+1,Smartphone,Electronics,3282.5
+2,Keyboard,Electronics,2292.01
+3,Laptop,Electronics,2410.47
+4,Smartphone,Electronics,1405.75
+5,Camera,Electronics,2100.54
+6,Smartphone,Electronics,3115.24
+7,Keyboard,Electronics,3654.58
+8,Keyboard,Electronics,3991.19
+9,Smartphone,Electronics,3613.61
+10,Laptop,Electronics,3596.08
+11,Smart Watch,Electronics,1396.95
+12,Laptop,Electronics,3855.07
+13,Laptop,Electronics,4936.85
+14,Keyboard,Electronics,3287.53
+15,Camera,Electronics,2295.33
+16,Headphones,Electronics,2334.12
+17,Keyboard,Electronics,4228.58
+18,Keyboard,Electronics,1845.63
+19,Monitor,Electronics,4417.9
+20,Tablet,Electronics,2960.35
+21,Monitor,Electronics,2424.49
+22,Headphones,Electronics,463.77
+23,Laptop,Electronics,1720.93
+24,Keyboard,Electronics,2622.28
+25,Laptop,Electronics,3971.75
+26,Tablet,Electronics,1244.45
+27,Laptop,Electronics,3079.19
+28,Headphones,Electronics,4461.44
+29,Keyboard,Electronics,3815.75
+30,Tablet,Electronics,630.53
+31,Monitor,Electronics,3200.52
+32,Keyboard,Electronics,4197.39
+33,Keyboard,Electronics,4756.33
+34,Camera,Electronics,1140.49
+35,Monitor,Electronics,1137.65
+36,Laptop,Electronics,1643.79
+37,Headphones,Electronics,866.33
+38,Laptop,Electronics,4757.15
+39,Smartphone,Electronics,3192.98
+40,Keyboard,Electronics,787.22
+41,Smart Watch,Electronics,358.93
+42,Keyboard,Electronics,601.59
+43,Laptop,Electronics,2421.06
+44,Laptop,Electronics,2187.56
+45,Smartphone,Electronics,2016.67
+46,Laptop,Electronics,1140.26
+47,Monitor,Electronics,335.51
+48,Laptop,Electronics,1382.51
+49,Smartphone,Electronics,2327.6
+50,Monitor,Electronics,2243.17
+51,Keyboard,Electronics,3389.93
+52,Smartphone,Electronics,2992.39
+53,Headphones,Electronics,2091.42
+54,Laptop,Electronics,2860.19
+55,Keyboard,Electronics,3381.84
+56,Monitor,Electronics,1392.17
+57,Keyboard,Electronics,4145.62
+58,Tablet,Electronics,790.39
+59,Smart Watch,Electronics,141.07
+60,Monitor,Electronics,2728.23
+61,Headphones,Electronics,3575.14
+62,Monitor,Electronics,4255.09
+63,Tablet,Electronics,1317.03
+64,Smart Watch,Electronics,2303.58
+65,Keyboard,Electronics,4931.74
+66,Keyboard,Electronics,2712.56
+67,Keyboard,Electronics,4981.35
+68,Monitor,Electronics,4933.24
+69,Tablet,Electronics,4697.12
+70,Smart Watch,Electronics,110.44
+71,Laptop,Electronics,2870.91
+72,Monitor,Electronics,370.77
+73,Camera,Electronics,1323.85
+74,Camera,Electronics,2972.53
+75,Camera,Electronics,128.98
+76,Smart Watch,Electronics,4267.53
+77,Smart Watch,Electronics,1953.99
+78,Tablet,Electronics,3647.78
+79,Smartphone,Electronics,374.9
+80,Camera,Electronics,1940.2
+81,Smartphone,Electronics,1421.27
+82,Tablet,Electronics,4536.16
+83,Tablet,Electronics,4739.87
+84,Keyboard,Electronics,1577.5
+85,Smartphone,Electronics,3221.53
+86,Monitor,Electronics,444.66
+87,Camera,Electronics,326.89
+88,Headphones,Electronics,3367.03
+89,Tablet,Electronics,3336.36
+90,Smart Watch,Electronics,3320.28
+91,Camera,Electronics,4536.28
+92,Keyboard,Electronics,3211.49
+93,Monitor,Electronics,4917.79
+94,Smartphone,Electronics,3991.72
+95,Smartphone,Electronics,4415.83
+96,Smartphone,Electronics,1854.66
+97,Smartphone,Electronics,3560.36
+98,Keyboard,Electronics,4045.39
+99,Laptop,Electronics,180.35
+100,Monitor,Electronics,2991.0
+101,Headphones,Electronics,2189.43
+102,Headphones,Electronics,1443.04
+103,Headphones,Electronics,346.92
+104,Camera,Electronics,3427.65
+105,Smartphone,Electronics,1676.62
+106,Smart Watch,Electronics,3100.33
+107,Tablet,Electronics,2497.84
+108,Smartphone,Electronics,4998.31
+109,Smartphone,Electronics,3130.14
+110,Tablet,Electronics,2198.37
+111,Laptop,Electronics,154.49
+112,Keyboard,Electronics,4788.21
+113,Laptop,Electronics,3220.44
+114,Smartphone,Electronics,4468.07
+115,Headphones,Electronics,1576.09
+116,Smartphone,Electronics,2173.05
+117,Keyboard,Electronics,4361.88
+118,Keyboard,Electronics,525.28
+119,Monitor,Electronics,3808.24
+120,Tablet,Electronics,4184.54
+121,Headphones,Electronics,857.8
+122,Laptop,Electronics,2075.68
+123,Monitor,Electronics,298.26
+124,Laptop,Electronics,1744.32
+125,Camera,Electronics,2794.14
+126,Headphones,Electronics,4994.7
+127,Laptop,Electronics,1311.98
+128,Monitor,Electronics,2448.41
+129,Camera,Electronics,3523.24
+130,Tablet,Electronics,1460.11
+131,Laptop,Electronics,215.73
+132,Laptop,Electronics,1026.61
+133,Camera,Electronics,369.28
+134,Keyboard,Electronics,507.2
+135,Camera,Electronics,2967.92
+136,Keyboard,Electronics,931.46
+137,Tablet,Electronics,3446.98
+138,Headphones,Electronics,3186.66
+139,Monitor,Electronics,2125.76
+140,Smartphone,Electronics,3069.61
+141,Camera,Electronics,4326.03
+142,Smart Watch,Electronics,946.69
+143,Camera,Electronics,422.65
+144,Laptop,Electronics,459.61
+145,Tablet,Electronics,4311.35
+146,Keyboard,Electronics,1200.41
+147,Headphones,Electronics,4664.71
+148,Tablet,Electronics,4917.39
+149,Monitor,Electronics,4600.75
+150,Monitor,Electronics,3501.92
+151,Monitor,Electronics,321.58
+152,Camera,Electronics,2907.41
+153,Tablet,Electronics,2142.09
+154,Tablet,Electronics,1212.2
+155,Camera,Electronics,3719.9
+156,Headphones,Electronics,1032.61
+157,Headphones,Electronics,1317.54
+158,Tablet,Electronics,502.45
+159,Laptop,Electronics,630.09
+160,Camera,Electronics,3257.37
+161,Camera,Electronics,2412.58
+162,Headphones,Electronics,3904.45
+163,Camera,Electronics,4356.97
+164,Smartphone,Electronics,1093.07
+165,Camera,Electronics,4914.22
+166,Smart Watch,Electronics,827.62
+167,Smart Watch,Electronics,2379.23
+168,Laptop,Electronics,2545.99
+169,Smart Watch,Electronics,3068.48
+170,Smart Watch,Electronics,631.16
+171,Camera,Electronics,4491.28
+172,Camera,Electronics,790.78
+173,Smart Watch,Electronics,778.68
+174,Smart Watch,Electronics,1293.02
+175,Tablet,Electronics,525.22
+176,Smart Watch,Electronics,2866.24
+177,Monitor,Electronics,3968.43
+178,Keyboard,Electronics,1663.19
+179,Keyboard,Electronics,870.61
+180,Laptop,Electronics,2479.62
+181,Smart Watch,Electronics,1900.24
+182,Laptop,Electronics,2130.57
+183,Headphones,Electronics,4290.59
+184,Camera,Electronics,3867.92
+185,Laptop,Electronics,4995.14
+186,Headphones,Electronics,3920.53
+187,Tablet,Electronics,3084.85
+188,Headphones,Electronics,256.25
+189,Tablet,Electronics,2620.99
+190,Tablet,Electronics,1858.31
+191,Camera,Electronics,2631.76
+192,Tablet,Electronics,2903.87
+193,Monitor,Electronics,165.33
+194,Keyboard,Electronics,4389.42
+195,Tablet,Electronics,3168.68
+196,Camera,Electronics,4351.22
+197,Monitor,Electronics,3633.55
+198,Keyboard,Electronics,146.37
+199,Laptop,Electronics,1867.59
+200,Tablet,Electronics,4140.78
+201,Shoes,Fashion,2119.42
+202,Jacket,Fashion,4688.55
+203,Jeans,Fashion,4861.2
+204,Cap,Fashion,1897.71
+205,T-Shirt,Fashion,364.41
+206,Watch,Fashion,1029.93
+207,Shoes,Fashion,3197.76
+208,Cap,Fashion,3748.96
+209,Jacket,Fashion,4185.95
+210,Jeans,Fashion,4155.68
+211,Handbag,Fashion,4689.2
+212,Cap,Fashion,2410.16
+213,Watch,Fashion,3797.74
+214,Dress,Fashion,1097.14
+215,Cap,Fashion,494.26
+216,Cap,Fashion,4938.62
+217,Cap,Fashion,89.11
+218,T-Shirt,Fashion,4315.54
+219,Watch,Fashion,1278.46
+220,Shoes,Fashion,2721.14
+221,Jeans,Fashion,4000.57
+222,Shoes,Fashion,3290.85
+223,Jacket,Fashion,4923.03
+224,Dress,Fashion,4015.21
+225,Watch,Fashion,2291.86
+226,Watch,Fashion,4232.94
+227,Cap,Fashion,3970.9
+228,Dress,Fashion,1385.65
+229,Handbag,Fashion,1694.27
+230,Shoes,Fashion,3150.0
+231,Dress,Fashion,815.7
+232,Shoes,Fashion,808.3
+233,Jacket,Fashion,3935.38
+234,Dress,Fashion,4164.05
+235,Handbag,Fashion,4009.91
+236,Shoes,Fashion,2961.03
+237,Dress,Fashion,654.02
+238,T-Shirt,Fashion,2265.46
+239,Dress,Fashion,269.6
+240,Dress,Fashion,2872.99
+241,Jacket,Fashion,3045.8
+242,Handbag,Fashion,1732.35
+243,T-Shirt,Fashion,4758.28
+244,Jacket,Fashion,2617.56
+245,Shoes,Fashion,3100.95
+246,Jeans,Fashion,1936.61
+247,Dress,Fashion,122.81
+248,Shoes,Fashion,2449.48
+249,Watch,Fashion,3520.44
+250,Jeans,Fashion,3763.49
+251,Jacket,Fashion,2136.47
+252,Jacket,Fashion,3188.19
+253,Watch,Fashion,1914.19
+254,Watch,Fashion,3274.14
+255,Dress,Fashion,4568.93
+256,Watch,Fashion,3151.42
+257,Dress,Fashion,3086.83
+258,Jeans,Fashion,743.85
+259,Watch,Fashion,882.15
+260,T-Shirt,Fashion,3402.94
+261,Dress,Fashion,3824.51
+262,Jeans,Fashion,504.22
+263,T-Shirt,Fashion,2328.93
+264,Handbag,Fashion,2999.4
+265,Shoes,Fashion,4574.73
+266,Jacket,Fashion,3534.75
+267,T-Shirt,Fashion,1260.21
+268,Dress,Fashion,2581.13
+269,Watch,Fashion,4908.72
+270,Handbag,Fashion,1342.3
+271,Handbag,Fashion,1086.63
+272,Cap,Fashion,714.94
+273,Jeans,Fashion,4210.04
+274,Shoes,Fashion,2186.09
+275,Cap,Fashion,4968.22
+276,Dress,Fashion,1101.45
+277,Jacket,Fashion,3890.09
+278,Jeans,Fashion,3589.76
+279,Jeans,Fashion,3435.55
+280,T-Shirt,Fashion,4015.11
+281,Jacket,Fashion,2586.76
+282,Handbag,Fashion,3507.22
+283,T-Shirt,Fashion,3867.14
+284,Cap,Fashion,2871.47
+285,Cap,Fashion,1680.78
+286,Dress,Fashion,2587.44
+287,Handbag,Fashion,924.05
+288,Jeans,Fashion,2802.89
+289,T-Shirt,Fashion,375.25
+290,Cap,Fashion,1432.4
+291,Shoes,Fashion,3012.01
+292,Jacket,Fashion,568.74
+293,Shoes,Fashion,4824.39
+294,Watch,Fashion,3114.63
+295,Cap,Fashion,1580.39
+296,T-Shirt,Fashion,1125.16
+297,Shoes,Fashion,3445.89
+298,Jeans,Fashion,708.01
+299,Cap,Fashion,2662.73
+300,Cap,Fashion,3943.43
+301,T-Shirt,Fashion,1576.68
+302,Jacket,Fashion,4349.88
+303,Cap,Fashion,4287.28
+304,Jeans,Fashion,4370.79
+305,Watch,Fashion,3074.61
+306,Shoes,Fashion,169.67
+307,Jacket,Fashion,170.31
+308,Handbag,Fashion,625.93
+309,Watch,Fashion,694.93
+310,Cap,Fashion,878.95
+311,Dress,Fashion,492.68
+312,Jeans,Fashion,97.94
+313,Watch,Fashion,1164.97
+314,T-Shirt,Fashion,142.08
+315,Jeans,Fashion,2325.43
+316,Shoes,Fashion,3800.8
+317,Jeans,Fashion,1166.24
+318,Shoes,Fashion,822.7
+319,T-Shirt,Fashion,422.05
+320,Cap,Fashion,4777.2
+321,Shoes,Fashion,198.0
+322,Jeans,Fashion,4170.98
+323,Handbag,Fashion,74.18
+324,Handbag,Fashion,1971.43
+325,Dress,Fashion,457.71
+326,Jacket,Fashion,4089.01
+327,T-Shirt,Fashion,4681.57
+328,Cap,Fashion,756.99
+329,Cap,Fashion,825.76
+330,Handbag,Fashion,1854.08
+331,T-Shirt,Fashion,2197.83
+332,Jacket,Fashion,3464.98
+333,Watch,Fashion,1182.02
+334,Jacket,Fashion,1843.98
+335,Jeans,Fashion,4775.86
+336,Shoes,Fashion,2135.0
+337,Watch,Fashion,4871.96
+338,T-Shirt,Fashion,1595.93
+339,Handbag,Fashion,1920.44
+340,Jeans,Fashion,2452.48
+341,T-Shirt,Fashion,4398.51
+342,Watch,Fashion,3344.43
+343,Watch,Fashion,547.45
+344,Jacket,Fashion,3304.76
+345,T-Shirt,Fashion,2978.83
+346,Cap,Fashion,1054.92
+347,Shoes,Fashion,1502.41
+348,T-Shirt,Fashion,2414.91
+349,Jeans,Fashion,3206.74
+350,Jacket,Fashion,1722.94
+351,Dress,Fashion,2103.62
+352,Jacket,Fashion,1220.68
+353,T-Shirt,Fashion,1150.37
+354,Dress,Fashion,1165.17
+355,Watch,Fashion,2428.55
+356,Jacket,Fashion,1145.36
+357,Jeans,Fashion,2960.82
+358,T-Shirt,Fashion,3527.73
+359,T-Shirt,Fashion,3987.27
+360,Handbag,Fashion,554.76
+361,Shoes,Fashion,3424.24
+362,Cap,Fashion,1834.87
+363,Jeans,Fashion,3581.17
+364,Dress,Fashion,2621.6
+365,Jeans,Fashion,1376.55
+366,Watch,Fashion,76.92
+367,T-Shirt,Fashion,1164.49
+368,Handbag,Fashion,3854.26
+369,Watch,Fashion,4342.88
+370,Watch,Fashion,2578.81
+371,Handbag,Fashion,1973.12
+372,Handbag,Fashion,3232.02
+373,T-Shirt,Fashion,533.52
+374,Jeans,Fashion,3825.75
+375,T-Shirt,Fashion,745.2
+376,Shoes,Fashion,60.84
+377,Dress,Fashion,4888.81
+378,Jeans,Fashion,3020.23
+379,T-Shirt,Fashion,2059.54
+380,T-Shirt,Fashion,4223.22
+381,Jeans,Fashion,4265.64
+382,Watch,Fashion,210.1
+383,Watch,Fashion,643.92
+384,Shoes,Fashion,1979.92
+385,Cap,Fashion,2392.14
+386,Watch,Fashion,4021.95
+387,Handbag,Fashion,2036.15
+388,Dress,Fashion,3255.14
+389,Shoes,Fashion,3384.51
+390,Handbag,Fashion,4958.44
+391,Dress,Fashion,1761.59
+392,Cap,Fashion,3933.69
+393,Shoes,Fashion,100.28
+394,T-Shirt,Fashion,1322.6
+395,Cap,Fashion,447.65
+396,T-Shirt,Fashion,4150.6
+397,Dress,Fashion,3925.82
+398,Watch,Fashion,1176.04
+399,Cap,Fashion,1914.14
+400,Handbag,Fashion,487.52
+401,Pressure Cooker,Home & Kitchen,3936.71
+402,Sofa,Home & Kitchen,619.24
+403,Sofa,Home & Kitchen,4691.43
+404,Lamp,Home & Kitchen,1128.52
+405,Pressure Cooker,Home & Kitchen,1848.47
+406,Lamp,Home & Kitchen,1807.9
+407,Chair,Home & Kitchen,296.22
+408,Chair,Home & Kitchen,4901.31
+409,Lamp,Home & Kitchen,1559.8
+410,Microwave,Home & Kitchen,4870.72
+411,Vacuum Cleaner,Home & Kitchen,4560.79
+412,Pressure Cooker,Home & Kitchen,719.39
+413,Sofa,Home & Kitchen,3455.24
+414,Pressure Cooker,Home & Kitchen,1055.49
+415,Dining Table,Home & Kitchen,238.2
+416,Chair,Home & Kitchen,2849.19
+417,Mixer,Home & Kitchen,1342.3
+418,Chair,Home & Kitchen,3242.64
+419,Dining Table,Home & Kitchen,1357.38
+420,Vacuum Cleaner,Home & Kitchen,3341.82
+421,Sofa,Home & Kitchen,253.96
+422,Microwave,Home & Kitchen,2120.8
+423,Sofa,Home & Kitchen,1513.23
+424,Sofa,Home & Kitchen,343.28
+425,Vacuum Cleaner,Home & Kitchen,113.13
+426,Mixer,Home & Kitchen,1846.88
+427,Lamp,Home & Kitchen,1648.85
+428,Microwave,Home & Kitchen,3320.67
+429,Dining Table,Home & Kitchen,981.63
+430,Dining Table,Home & Kitchen,2278.03
+431,Mixer,Home & Kitchen,4970.08
+432,Chair,Home & Kitchen,4542.03
+433,Lamp,Home & Kitchen,1530.88
+434,Dining Table,Home & Kitchen,2484.34
+435,Pressure Cooker,Home & Kitchen,3410.89
+436,Dining Table,Home & Kitchen,1972.42
+437,Sofa,Home & Kitchen,3089.59
+438,Lamp,Home & Kitchen,3868.23
+439,Pressure Cooker,Home & Kitchen,2794.61
+440,Dining Table,Home & Kitchen,2255.78
+441,Microwave,Home & Kitchen,1095.87
+442,Vacuum Cleaner,Home & Kitchen,3111.26
+443,Dining Table,Home & Kitchen,180.19
+444,Mixer,Home & Kitchen,4016.7
+445,Vacuum Cleaner,Home & Kitchen,3276.03
+446,Lamp,Home & Kitchen,2198.63
+447,Dining Table,Home & Kitchen,726.26
+448,Chair,Home & Kitchen,3918.13
+449,Vacuum Cleaner,Home & Kitchen,1460.21
+450,Pressure Cooker,Home & Kitchen,3618.22
+451,Sofa,Home & Kitchen,1911.32
+452,Sofa,Home & Kitchen,2797.27
+453,Lamp,Home & Kitchen,1942.95
+454,Lamp,Home & Kitchen,4499.86
+455,Pressure Cooker,Home & Kitchen,4612.39
+456,Chair,Home & Kitchen,3736.16
+457,Dining Table,Home & Kitchen,3261.42
+458,Pressure Cooker,Home & Kitchen,1276.68
+459,Mixer,Home & Kitchen,1813.1
+460,Chair,Home & Kitchen,4409.12
+461,Mixer,Home & Kitchen,2597.48
+462,Dining Table,Home & Kitchen,91.01
+463,Lamp,Home & Kitchen,3161.78
+464,Dining Table,Home & Kitchen,1291.88
+465,Mixer,Home & Kitchen,1645.55
+466,Lamp,Home & Kitchen,747.73
+467,Microwave,Home & Kitchen,969.01
+468,Vacuum Cleaner,Home & Kitchen,1719.87
+469,Dining Table,Home & Kitchen,2706.78
+470,Dining Table,Home & Kitchen,4312.44
+471,Chair,Home & Kitchen,3905.81
+472,Mixer,Home & Kitchen,2673.91
+473,Microwave,Home & Kitchen,4056.14
+474,Chair,Home & Kitchen,4258.49
+475,Lamp,Home & Kitchen,1014.07
+476,Vacuum Cleaner,Home & Kitchen,2470.48
+477,Chair,Home & Kitchen,3683.06
+478,Microwave,Home & Kitchen,4068.68
+479,Microwave,Home & Kitchen,2831.96
+480,Pressure Cooker,Home & Kitchen,141.87
+481,Vacuum Cleaner,Home & Kitchen,3204.87
+482,Sofa,Home & Kitchen,3969.15
+483,Mixer,Home & Kitchen,3495.46
+484,Dining Table,Home & Kitchen,2929.29
+485,Dining Table,Home & Kitchen,3685.55
+486,Lamp,Home & Kitchen,112.87
+487,Sofa,Home & Kitchen,4411.7
+488,Sofa,Home & Kitchen,223.27
+489,Lamp,Home & Kitchen,4892.43
+490,Pressure Cooker,Home & Kitchen,4859.2
+491,Pressure Cooker,Home & Kitchen,1774.33
+492,Pressure Cooker,Home & Kitchen,171.27
+493,Vacuum Cleaner,Home & Kitchen,2975.93
+494,Dining Table,Home & Kitchen,4453.66
+495,Microwave,Home & Kitchen,2573.68
+496,Vacuum Cleaner,Home & Kitchen,2380.58
+497,Pressure Cooker,Home & Kitchen,1266.13
+498,Lamp,Home & Kitchen,3738.3
+499,Lamp,Home & Kitchen,2095.1
+500,Vacuum Cleaner,Home & Kitchen,3061.0
+501,Sofa,Home & Kitchen,3143.41
+502,Vacuum Cleaner,Home & Kitchen,941.28
+503,Vacuum Cleaner,Home & Kitchen,1171.57
+504,Sofa,Home & Kitchen,1131.28
+505,Pressure Cooker,Home & Kitchen,4741.46
+506,Sofa,Home & Kitchen,3792.43
+507,Microwave,Home & Kitchen,3398.13
+508,Dining Table,Home & Kitchen,2876.33
+509,Chair,Home & Kitchen,1666.0
+510,Vacuum Cleaner,Home & Kitchen,3835.71
+511,Dining Table,Home & Kitchen,4623.41
+512,Pressure Cooker,Home & Kitchen,361.31
+513,Microwave,Home & Kitchen,1575.55
+514,Chair,Home & Kitchen,4469.28
+515,Vacuum Cleaner,Home & Kitchen,2615.9
+516,Microwave,Home & Kitchen,794.05
+517,Sofa,Home & Kitchen,1954.02
+518,Dining Table,Home & Kitchen,3222.66
+519,Vacuum Cleaner,Home & Kitchen,215.3
+520,Lamp,Home & Kitchen,4061.23
+521,Dining Table,Home & Kitchen,2935.92
+522,Sofa,Home & Kitchen,3972.58
+523,Mixer,Home & Kitchen,3419.51
+524,Mixer,Home & Kitchen,4335.21
+525,Vacuum Cleaner,Home & Kitchen,3759.3
+526,Sofa,Home & Kitchen,1289.25
+527,Microwave,Home & Kitchen,2339.36
+528,Chair,Home & Kitchen,383.54
+529,Dining Table,Home & Kitchen,2651.38
+530,Pressure Cooker,Home & Kitchen,1004.25
+531,Dining Table,Home & Kitchen,982.79
+532,Sofa,Home & Kitchen,3592.95
+533,Vacuum Cleaner,Home & Kitchen,3760.58
+534,Mixer,Home & Kitchen,2099.57
+535,Dining Table,Home & Kitchen,587.83
+536,Pressure Cooker,Home & Kitchen,2333.27
+537,Mixer,Home & Kitchen,174.6
+538,Microwave,Home & Kitchen,1313.93
+539,Sofa,Home & Kitchen,4434.84
+540,Microwave,Home & Kitchen,3678.28
+541,Pressure Cooker,Home & Kitchen,649.16
+542,Lamp,Home & Kitchen,4662.11
+543,Vacuum Cleaner,Home & Kitchen,4360.57
+544,Sofa,Home & Kitchen,4518.43
+545,Microwave,Home & Kitchen,367.84
+546,Dining Table,Home & Kitchen,3903.28
+547,Lamp,Home & Kitchen,2982.64
+548,Vacuum Cleaner,Home & Kitchen,2042.0
+549,Sofa,Home & Kitchen,3203.59
+550,Chair,Home & Kitchen,118.28
+551,Pressure Cooker,Home & Kitchen,1156.79
+552,Microwave,Home & Kitchen,274.47
+553,Pressure Cooker,Home & Kitchen,2757.69
+554,Lamp,Home & Kitchen,2395.92
+555,Dining Table,Home & Kitchen,2052.77
+556,Vacuum Cleaner,Home & Kitchen,98.38
+557,Chair,Home & Kitchen,4455.68
+558,Pressure Cooker,Home & Kitchen,4490.47
+559,Chair,Home & Kitchen,3767.72
+560,Mixer,Home & Kitchen,1442.44
+561,Vacuum Cleaner,Home & Kitchen,4041.82
+562,Mixer,Home & Kitchen,2800.95
+563,Mixer,Home & Kitchen,2189.54
+564,Sofa,Home & Kitchen,1065.87
+565,Vacuum Cleaner,Home & Kitchen,218.22
+566,Sofa,Home & Kitchen,1126.77
+567,Vacuum Cleaner,Home & Kitchen,4180.77
+568,Dining Table,Home & Kitchen,1346.44
+569,Microwave,Home & Kitchen,3463.26
+570,Dining Table,Home & Kitchen,990.43
+571,Mixer,Home & Kitchen,3827.41
+572,Microwave,Home & Kitchen,2624.49
+573,Chair,Home & Kitchen,1562.37
+574,Chair,Home & Kitchen,3267.17
+575,Chair,Home & Kitchen,3892.34
+576,Microwave,Home & Kitchen,1422.06
+577,Dining Table,Home & Kitchen,3289.93
+578,Vacuum Cleaner,Home & Kitchen,1466.83
+579,Vacuum Cleaner,Home & Kitchen,1312.61
+580,Mixer,Home & Kitchen,3640.51
+581,Microwave,Home & Kitchen,2826.28
+582,Vacuum Cleaner,Home & Kitchen,2797.17
+583,Dining Table,Home & Kitchen,1057.15
+584,Microwave,Home & Kitchen,4632.91
+585,Sofa,Home & Kitchen,3262.43
+586,Mixer,Home & Kitchen,3196.46
+587,Dining Table,Home & Kitchen,2813.42
+588,Lamp,Home & Kitchen,1759.51
+589,Microwave,Home & Kitchen,3312.85
+590,Mixer,Home & Kitchen,1856.97
+591,Microwave,Home & Kitchen,219.18
+592,Mixer,Home & Kitchen,487.44
+593,Vacuum Cleaner,Home & Kitchen,2459.08
+594,Vacuum Cleaner,Home & Kitchen,304.2
+595,Microwave,Home & Kitchen,1259.54
+596,Pressure Cooker,Home & Kitchen,409.72
+597,Sofa,Home & Kitchen,3808.17
+598,Sofa,Home & Kitchen,2048.14
+599,Mixer,Home & Kitchen,2578.96
+600,Pressure Cooker,Home & Kitchen,3009.35
+601,Python,Books,2386.78
+602,Data Science,Books,4571.1
+603,Artificial Intelligence,Books,2677.23
+604,SQL,Books,68.81
+605,Python,Books,1278.5
+606,SQL,Books,2116.37
+607,SQL,Books,909.49
+608,Machine Learning,Books,2248.94
+609,Machine Learning,Books,3028.6
+610,Statistics,Books,4533.25
+611,Machine Learning,Books,4711.75
+612,Python,Books,3896.62
+613,Power BI,Books,4829.43
+614,Power BI,Books,3946.38
+615,SQL,Books,1405.78
+616,Statistics,Books,1287.14
+617,Statistics,Books,1263.18
+618,Data Science,Books,2970.8
+619,Power BI,Books,1252.71
+620,Power BI,Books,261.55
+621,Power BI,Books,3180.08
+622,Data Science,Books,540.71
+623,SQL,Books,1736.27
+624,Power BI,Books,1194.43
+625,Python,Books,4097.11
+626,Data Science,Books,2516.57
+627,Python,Books,369.36
+628,Artificial Intelligence,Books,1959.29
+629,Python,Books,4975.11
+630,Artificial Intelligence,Books,3533.58
+631,SQL,Books,4251.37
+632,Python,Books,1313.85
+633,Business Analytics,Books,570.71
+634,Power BI,Books,233.88
+635,Machine Learning,Books,3798.54
+636,Power BI,Books,1460.59
+637,Business Analytics,Books,1572.47
+638,Statistics,Books,2043.34
+639,Machine Learning,Books,4090.58
+640,Data Science,Books,3528.05
+641,Business Analytics,Books,4637.01
+642,Power BI,Books,3998.92
+643,Business Analytics,Books,4845.87
+644,Python,Books,3532.31
+645,Machine Learning,Books,3075.54
+646,Statistics,Books,3221.08
+647,Machine Learning,Books,2067.81
+648,Python,Books,2161.89
+649,Business Analytics,Books,1494.3
+650,Data Science,Books,2988.63
+651,Artificial Intelligence,Books,3239.86
+652,Data Science,Books,2053.1
+653,Machine Learning,Books,3393.51
+654,Business Analytics,Books,3719.62
+655,Statistics,Books,2111.6
+656,SQL,Books,4535.66
+657,Artificial Intelligence,Books,1800.05
+658,Statistics,Books,2435.17
+659,Business Analytics,Books,3586.65
+660,Statistics,Books,2836.15
+661,Artificial Intelligence,Books,4824.47
+662,Machine Learning,Books,2099.29
+663,Machine Learning,Books,2227.07
+664,Artificial Intelligence,Books,2729.57
+665,Power BI,Books,991.04
+666,Data Science,Books,235.78
+667,Power BI,Books,1379.93
+668,Statistics,Books,71.52
+669,Statistics,Books,4171.39
+670,Data Science,Books,2507.83
+671,Python,Books,819.26
+672,Business Analytics,Books,4069.46
+673,Power BI,Books,3108.35
+674,SQL,Books,4570.04
+675,SQL,Books,3630.26
+676,Machine Learning,Books,2218.88
+677,Data Science,Books,1081.2
+678,Power BI,Books,2966.04
+679,Python,Books,1152.83
+680,Python,Books,1554.9
+681,Business Analytics,Books,1314.53
+682,Power BI,Books,2213.36
+683,Python,Books,2586.91
+684,Data Science,Books,1628.18
+685,SQL,Books,125.14
+686,Data Science,Books,3894.66
+687,SQL,Books,3092.86
+688,Business Analytics,Books,4593.81
+689,Python,Books,4339.8
+690,Machine Learning,Books,3142.0
+691,Machine Learning,Books,3408.16
+692,Machine Learning,Books,683.13
+693,Artificial Intelligence,Books,209.78
+694,Business Analytics,Books,3981.99
+695,Artificial Intelligence,Books,948.97
+696,Python,Books,376.5
+697,Data Science,Books,1898.73
+698,Statistics,Books,1856.19
+699,Business Analytics,Books,1541.34
+700,Data Science,Books,1100.33
+701,Power BI,Books,2798.46
+702,Python,Books,3443.16
+703,Business Analytics,Books,3364.71
+704,Python,Books,3931.87
+705,Data Science,Books,343.63
+706,Statistics,Books,4954.12
+707,Business Analytics,Books,1090.39
+708,Artificial Intelligence,Books,623.2
+709,Data Science,Books,82.82
+710,Python,Books,3744.52
+711,Data Science,Books,4148.84
+712,Data Science,Books,4399.09
+713,SQL,Books,3316.96
+714,Machine Learning,Books,4917.95
+715,Business Analytics,Books,1923.41
+716,Python,Books,4032.31
+717,Power BI,Books,1501.75
+718,Statistics,Books,1914.19
+719,Business Analytics,Books,3526.78
+720,SQL,Books,2575.81
+721,Artificial Intelligence,Books,1103.96
+722,Data Science,Books,4340.7
+723,Business Analytics,Books,1674.3
+724,Statistics,Books,4242.44
+725,Statistics,Books,1351.14
+726,Python,Books,1953.3
+727,Machine Learning,Books,1378.19
+728,Power BI,Books,2118.71
+729,Statistics,Books,1012.06
+730,Power BI,Books,4073.71
+731,Artificial Intelligence,Books,3059.6
+732,Data Science,Books,2962.51
+733,Data Science,Books,3643.38
+734,SQL,Books,2593.77
+735,Statistics,Books,2611.77
+736,Python,Books,1477.82
+737,Artificial Intelligence,Books,3215.15
+738,Machine Learning,Books,2124.23
+739,Machine Learning,Books,4691.5
+740,Business Analytics,Books,1337.5
+741,SQL,Books,733.66
+742,Data Science,Books,648.65
+743,Machine Learning,Books,4339.57
+744,Python,Books,4336.42
+745,Power BI,Books,3292.03
+746,Machine Learning,Books,4401.91
+747,Artificial Intelligence,Books,1506.82
+748,SQL,Books,3448.21
+749,SQL,Books,3965.85
+750,Artificial Intelligence,Books,4968.49
+751,Statistics,Books,1685.28
+752,Business Analytics,Books,3052.96
+753,Python,Books,4602.49
+754,Business Analytics,Books,968.42
+755,Data Science,Books,1967.44
+756,Business Analytics,Books,699.04
+757,Machine Learning,Books,334.14
+758,Machine Learning,Books,4708.69
+759,Statistics,Books,2261.39
+760,Machine Learning,Books,2238.2
+761,SQL,Books,3254.39
+762,Statistics,Books,590.34
+763,Python,Books,1459.85
+764,Machine Learning,Books,2024.73
+765,Business Analytics,Books,2442.21
+766,Data Science,Books,4984.01
+767,Statistics,Books,4032.49
+768,Machine Learning,Books,3729.74
+769,Power BI,Books,1392.98
+770,Data Science,Books,2423.23
+771,Business Analytics,Books,443.85
+772,Data Science,Books,2384.68
+773,Statistics,Books,3908.35
+774,SQL,Books,4054.84
+775,Python,Books,4195.55
+776,Artificial Intelligence,Books,1705.69
+777,Python,Books,4616.78
+778,Artificial Intelligence,Books,4515.68
+779,Machine Learning,Books,2821.1
+780,Power BI,Books,1916.49
+781,Business Analytics,Books,2048.23
+782,Artificial Intelligence,Books,4782.01
+783,Machine Learning,Books,3391.7
+784,Data Science,Books,2460.18
+785,Data Science,Books,4213.84
+786,Data Science,Books,3032.49
+787,Python,Books,2620.84
+788,Business Analytics,Books,2615.17
+789,Machine Learning,Books,2845.98
+790,SQL,Books,4935.16
+791,Artificial Intelligence,Books,654.9
+792,Machine Learning,Books,1651.58
+793,Python,Books,3742.13
+794,Artificial Intelligence,Books,3069.03
+795,Artificial Intelligence,Books,3960.27
+796,Artificial Intelligence,Books,2359.0
+797,Power BI,Books,2317.31
+798,Business Analytics,Books,731.65
+799,Artificial Intelligence,Books,1399.84
+800,Power BI,Books,2428.09
+801,Gym Bag,Sports,365.53
+802,Running Shoes,Sports,1300.1
+803,Basketball,Sports,2770.56
+804,Yoga Mat,Sports,4528.91
+805,Dumbbells,Sports,1622.15
+806,Cricket Bat,Sports,4366.82
+807,Tennis Racket,Sports,3074.21
+808,Yoga Mat,Sports,1940.06
+809,Football,Sports,1234.21
+810,Basketball,Sports,4908.83
+811,Football,Sports,1180.52
+812,Gym Bag,Sports,2639.81
+813,Cricket Bat,Sports,3396.02
+814,Football,Sports,2821.15
+815,Running Shoes,Sports,2697.96
+816,Dumbbells,Sports,2322.3
+817,Dumbbells,Sports,1823.23
+818,Cricket Bat,Sports,997.38
+819,Tennis Racket,Sports,4198.29
+820,Basketball,Sports,4926.39
+821,Gym Bag,Sports,4843.63
+822,Dumbbells,Sports,4195.74
+823,Dumbbells,Sports,3473.48
+824,Yoga Mat,Sports,3877.33
+825,Gym Bag,Sports,4081.64
+826,Cricket Bat,Sports,3827.22
+827,Dumbbells,Sports,3899.65
+828,Cricket Bat,Sports,2617.93
+829,Basketball,Sports,2061.34
+830,Dumbbells,Sports,3687.37
+831,Gym Bag,Sports,396.51
+832,Tennis Racket,Sports,3987.88
+833,Gym Bag,Sports,1077.77
+834,Cricket Bat,Sports,1246.86
+835,Tennis Racket,Sports,754.95
+836,Gym Bag,Sports,692.64
+837,Gym Bag,Sports,1550.64
+838,Yoga Mat,Sports,2041.88
+839,Running Shoes,Sports,4055.34
+840,Yoga Mat,Sports,2856.76
+841,Dumbbells,Sports,200.06
+842,Running Shoes,Sports,1163.74
+843,Yoga Mat,Sports,1381.67
+844,Tennis Racket,Sports,4094.77
+845,Running Shoes,Sports,1471.96
+846,Basketball,Sports,589.24
+847,Dumbbells,Sports,1932.44
+848,Football,Sports,4530.02
+849,Football,Sports,4246.83
+850,Basketball,Sports,4326.98
+851,Tennis Racket,Sports,4488.83
+852,Basketball,Sports,2686.55
+853,Football,Sports,3959.79
+854,Basketball,Sports,4122.95
+855,Running Shoes,Sports,1268.17
+856,Gym Bag,Sports,1640.66
+857,Yoga Mat,Sports,3183.27
+858,Gym Bag,Sports,2646.95
+859,Gym Bag,Sports,3013.41
+860,Football,Sports,4640.57
+861,Basketball,Sports,4388.95
+862,Tennis Racket,Sports,492.9
+863,Running Shoes,Sports,708.51
+864,Yoga Mat,Sports,122.18
+865,Yoga Mat,Sports,4467.09
+866,Cricket Bat,Sports,4642.87
+867,Dumbbells,Sports,1668.92
+868,Yoga Mat,Sports,3491.19
+869,Basketball,Sports,2337.74
+870,Gym Bag,Sports,4881.5
+871,Cricket Bat,Sports,3275.69
+872,Basketball,Sports,2427.86
+873,Tennis Racket,Sports,4031.42
+874,Tennis Racket,Sports,1233.16
+875,Running Shoes,Sports,2207.65
+876,Yoga Mat,Sports,4527.31
+877,Football,Sports,513.71
+878,Yoga Mat,Sports,1319.66
+879,Running Shoes,Sports,2266.35
+880,Gym Bag,Sports,465.67
+881,Basketball,Sports,4426.96
+882,Running Shoes,Sports,312.59
+883,Gym Bag,Sports,1442.64
+884,Football,Sports,1108.34
+885,Yoga Mat,Sports,361.83
+886,Dumbbells,Sports,4444.34
+887,Basketball,Sports,3210.28
+888,Running Shoes,Sports,4140.6
+889,Tennis Racket,Sports,1315.38
+890,Gym Bag,Sports,1878.8
+891,Running Shoes,Sports,1443.14
+892,Cricket Bat,Sports,681.0
+893,Football,Sports,1140.89
+894,Yoga Mat,Sports,3700.27
+895,Gym Bag,Sports,2302.06
+896,Basketball,Sports,2206.19
+897,Yoga Mat,Sports,3390.59
+898,Cricket Bat,Sports,4369.81
+899,Basketball,Sports,3541.54
+900,Cricket Bat,Sports,4468.43
+901,Tennis Racket,Sports,4145.41
+902,Tennis Racket,Sports,1731.27
+903,Yoga Mat,Sports,4136.48
+904,Running Shoes,Sports,3166.47
+905,Gym Bag,Sports,670.59
+906,Gym Bag,Sports,4040.21
+907,Football,Sports,2507.71
+908,Cricket Bat,Sports,4186.66
+909,Tennis Racket,Sports,3921.75
+910,Yoga Mat,Sports,4845.73
+911,Dumbbells,Sports,3985.69
+912,Cricket Bat,Sports,1262.08
+913,Yoga Mat,Sports,3884.36
+914,Dumbbells,Sports,3379.67
+915,Cricket Bat,Sports,2539.8
+916,Running Shoes,Sports,141.36
+917,Basketball,Sports,3365.89
+918,Football,Sports,3803.15
+919,Running Shoes,Sports,3855.77
+920,Gym Bag,Sports,3576.46
+921,Cricket Bat,Sports,699.14
+922,Gym Bag,Sports,3103.27
+923,Gym Bag,Sports,587.82
+924,Running Shoes,Sports,3867.93
+925,Dumbbells,Sports,1131.7
+926,Dumbbells,Sports,819.9
+927,Tennis Racket,Sports,3963.83
+928,Tennis Racket,Sports,638.23
+929,Yoga Mat,Sports,1923.99
+930,Tennis Racket,Sports,4831.31
+931,Yoga Mat,Sports,1393.75
+932,Basketball,Sports,2757.9
+933,Running Shoes,Sports,1308.17
+934,Football,Sports,352.85
+935,Basketball,Sports,3909.15
+936,Tennis Racket,Sports,581.96
+937,Running Shoes,Sports,4673.74
+938,Football,Sports,4781.4
+939,Dumbbells,Sports,1252.54
+940,Running Shoes,Sports,3438.47
+941,Football,Sports,4253.2
+942,Tennis Racket,Sports,3807.08
+943,Tennis Racket,Sports,4730.69
+944,Basketball,Sports,4405.66
+945,Basketball,Sports,174.29
+946,Running Shoes,Sports,3422.72
+947,Running Shoes,Sports,3548.95
+948,Gym Bag,Sports,4103.84
+949,Yoga Mat,Sports,3054.65
+950,Running Shoes,Sports,1953.58
+951,Running Shoes,Sports,3679.51
+952,Dumbbells,Sports,2754.51
+953,Tennis Racket,Sports,4179.79
+954,Tennis Racket,Sports,2991.78
+955,Yoga Mat,Sports,1077.23
+956,Football,Sports,2912.85
+957,Running Shoes,Sports,443.26
+958,Running Shoes,Sports,3821.2
+959,Dumbbells,Sports,2677.24
+960,Basketball,Sports,3936.8
+961,Football,Sports,3410.32
+962,Running Shoes,Sports,2437.37
+963,Tennis Racket,Sports,3039.8
+964,Tennis Racket,Sports,109.98
+965,Cricket Bat,Sports,2826.23
+966,Gym Bag,Sports,4077.43
+967,Yoga Mat,Sports,2050.85
+968,Football,Sports,4171.26
+969,Yoga Mat,Sports,1740.29
+970,Gym Bag,Sports,828.96
+971,Running Shoes,Sports,3410.63
+972,Gym Bag,Sports,3219.63
+973,Football,Sports,4484.99
+974,Basketball,Sports,2265.17
+975,Dumbbells,Sports,1815.57
+976,Dumbbells,Sports,4121.55
+977,Football,Sports,3983.61
+978,Football,Sports,3339.43
+979,Football,Sports,2453.9
+980,Basketball,Sports,275.95
+981,Gym Bag,Sports,3976.09
+982,Football,Sports,4439.01
+983,Yoga Mat,Sports,1080.38
+984,Football,Sports,3182.3
+985,Yoga Mat,Sports,4601.99
+986,Yoga Mat,Sports,2426.05
+987,Dumbbells,Sports,991.21
+988,Basketball,Sports,255.09
+989,Yoga Mat,Sports,3164.15
+990,Yoga Mat,Sports,4132.23
+991,Yoga Mat,Sports,114.5
+992,Dumbbells,Sports,1215.86
+993,Cricket Bat,Sports,2892.08
+994,Cricket Bat,Sports,4549.18
+995,Football,Sports,647.92
+996,Basketball,Sports,336.73
+997,Tennis Racket,Sports,3798.71
+998,Dumbbells,Sports,4553.42
+999,Cricket Bat,Sports,3688.12
+1000,Yoga Mat,Sports,4642.67
