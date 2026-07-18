@@ -162,7 +162,3 @@ B.Tech CSE
 Woxsen University
 
 
-
-# ⭐ If you like this project
-
-Give this repository a ⭐ on GitHub.
